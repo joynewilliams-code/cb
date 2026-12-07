@@ -1,0 +1,45 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;background:#000;overflow:hidden}
+body{font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+:root{--or:#ff9a1f}
+.stage{position:absolute;left:50%;top:50%;width:1672px;height:941px;transform-origin:0 0;overflow:hidden;background:#000;color:#fff}
+.plate{position:absolute;inset:0;width:100%;height:100%;display:block}
+.abs{position:absolute;display:block}
+.px{position:absolute}
+img.abs{height:auto}
+.t{white-space:nowrap;line-height:1;text-decoration:none;color:#fff}
+.sans{font-family:Inter,system-ui,sans-serif;font-weight:400}
+.serif{font-family:"Cormorant Garamond",Garamond,"Times New Roman",serif;font-weight:500}
+.nav{font-weight:500;color:#f4f1ec}
+.or{color:var(--or);font-weight:500}
+.eyebrow{font-weight:500}
+.h1 em,.h2 em{font-style:italic;color:var(--or);font-weight:500}
+.orangei{font-style:italic;color:var(--or)}
+.para{color:rgba(255,255,255,.92)}
+.body{color:rgba(255,255,255,.9)}
+.label{font-weight:500}
+.small{font-weight:400;color:rgba(255,255,255,.88)}
+.dim{color:rgba(255,255,255,.7)}
+.tiny{font-weight:600;color:#fff}
+.money{font-weight:500;font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.cname{font-weight:500;color:#fff}
+.csub{color:rgba(255,255,255,.55)}
+.it{font-style:italic}
+.mask{display:block;overflow:hidden;padding:.12em .05em}
+.inner{display:block}
+.chev,.arrow{position:absolute;fill:none;stroke:var(--or);stroke-linecap:round;stroke-linejoin:round}
+.chev{width:9px;height:6px;stroke-width:2.4}
+.arrow{width:15px;height:10px;stroke-width:2.2}
+.pill{position:absolute;display:block;border:1.5px solid var(--or);border-radius:999px;text-decoration:none}
+.pill .abs{position:absolute}
+.pt{font-weight:500;font-size:15px}
+.circ{position:absolute;display:block;border:1.5px solid var(--or);border-radius:50%;text-decoration:none}
+.circ .arrow{position:absolute}
+.scroll{border-color:rgba(255,255,255,.6);overflow:hidden}
+.scroll svg{position:absolute;left:15px;top:13px;width:14px;height:18px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(-3px);opacity:.55}50%{transform:translateY(4px);opacity:1}}
+.badge{border:1.5px solid rgba(255,154,31,.85);border-radius:50%;background:radial-gradient(circle,rgba(10,6,3,.72),rgba(10,6,3,.4))}
+.card{border:1px solid rgba(255,255,255,.1);border-radius:14px;background:rgba(20,13,8,.92)}
+html.js [data-a]{opacity:0}
+html.js [data-a="t"]{opacity:1}
+@media (prefers-reduced-motion:reduce){html.js [data-a]{opacity:1}}
